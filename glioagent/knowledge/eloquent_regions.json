@@ -1,0 +1,11 @@
+{
+  "_comment": "Keyword index to derive location_eloquence from the trace's atlas location (structured_findings.findings.location.region/lobe, HOCPAL/AAL names). Substring match, case-insensitive. Priority: deep > eloquent > resectable. Used only by the copilot recommend_treatment tool to choose resection vs stereotactic biopsy.",
+  "deep": ["thalam", "basal ganglia", "putamen", "pallid", "caudate", "insula", "insular",
+           "brainstem", "brain stem", "midbrain", "pons", "medulla", "corpus callosum",
+           "callosal", "ventric", "periventric", "deep", "pineal", "diencephal"],
+  "eloquent": ["precentral", "postcentral", "motor", "central opercular", "operculum", "opercular",
+               "frontal inf", "inferior frontal", "pars opercularis", "pars triangularis",
+               "broca", "wernicke", "superior temporal", "temporal sup", "supramarginal",
+               "angular", "heschl", "planum tempor", "sensorimotor", "rolandic"],
+  "resectable_default": "resectable"
+}
